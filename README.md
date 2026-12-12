@@ -5,6 +5,6 @@ My LeetCode solutions in Python
 3. Longest Substring Without Repeating Characters
 4. Median of Two Sorted Arrays  class Solution
 5. Longest Palindromic Substring
-
+6. Zigzag Conversion
 
 
