@@ -7,5 +7,6 @@ My LeetCode solutions in Python
 5. Longest Palindromic Substring
 6. Zigzag Conversion
 7. Reverse Integer
+8. String to Integer (atoi)
 
 
