@@ -8,5 +8,6 @@ My LeetCode solutions in Python
 6. Zigzag Conversion
 7. Reverse Integer
 8. String to Integer (atoi)
+9. Palindrome Number
 
 
